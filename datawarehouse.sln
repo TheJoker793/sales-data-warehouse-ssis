@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "datawarehouse", "datawarehouse.dtproj", "{49F383DC-79B8-9118-F76D-AB89A0DEFAA2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{49F383DC-79B8-9118-F76D-AB89A0DEFAA2}.Development|Default.ActiveCfg = Development
+		{49F383DC-79B8-9118-F76D-AB89A0DEFAA2}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E201CDA5-9988-45D2-A864-A0A53F9B606A}
+	EndGlobalSection
+EndGlobal

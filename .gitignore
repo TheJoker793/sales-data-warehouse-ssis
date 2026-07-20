@@ -1,0 +1,17 @@
+# Visual Studio / SSDT
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.dtsx.dtsConfig
+
+# Sensitive / local files - do NOT commit real data or credentials
+*.mdb
+*.accdb
+*.env
+connectionstrings.config
+
+# OS files
+.DS_Store
+Thumbs.db
